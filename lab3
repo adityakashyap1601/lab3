@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+        }
+        #box1{
+            display: flex;
+            justify-content: space-between;
+            background-color: blue;
+        }
+        .navbar{
+            display: flex;
+            justify-content: flex-end;
+            gap: 25px;
+            color: rgb(244, 213, 190);
+            
+        }
+        .neww{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            
+            
+
+        }
+        #skillbox{
+        
+            display: flex;
+            justify-content: space-between; color: aliceblue;
+        }
+        .normal{
+            background-color: blue;
+            width: 30%;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        #Project{
+          display: flex;
+          flex-direction: column;
+          gap: 50px;
+        }
+        .yo{
+            background-color: aliceblue;
+            text-align: center;
+            border-radius: 12px;
+            width: 670px;
+            height: 200px;
+            margin-left: 150px;
+        }
+.form
+{
+    text-align: center;
+    background-color: aliceblue;
+    border-radius: 12px;
+    width: 500px;
+    margin-left: 200px;
+}
+        
+
+
+
+
+
+
+    </style>
+</head>
+<body style="background-color: rgb(183, 178, 176);">
+    <div id="box1">
+        <div class="1stblue" style="color: aliceblue;">
+            <h3>My Portfolio</h3>
+ </div>
+ <div class="navbar">
+    <h4>About</h4>
+    <h4>Skills</h4>
+    <h4>Projects</h4>
+    <h4>Contact</h4>
+</div>
+ </div>
+ <div class="neww">
+    <div>
+    <h1>Hi, I am</h1>
+    <h1 style="color: rgb(224, 144, 144);">Full Stack Developer</h1>
+    <p>Building modern web applications with stack.</p>
+</div>
+
+    <img src="https://imgs.search.brave.com/kf8zGOYssKAJ07qO89ZcHYi5qT9XxzTsqCNNUxNoG54/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbnN0/YWRwd29ybGQuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI1/LzExL25vLWRwLXdo/YXRzYXBwLTEuanBn" style=" width: 10%; border-radius: 100%;">
+</div>
+<div>
+    <h3>About Me</h3>
+    <p>Hello! My name is John Doe, and i am currently learning web development.This is my first Portfolio website where i showcase my passion for creating interactive and responsive web pages. I am a student at K.R Mangalam University,pursuing a B Tech Degree, and i am deeply interested in technology and coding . I love exploring new skills every day, annd i always aim to improve my knowledge in the field at web development. With a hardworking and consistent mindset, i am determined to grow as a developer and build reative projects that makes a real impact.</p>
+
+
+</div>
+<div>
+    <br>
+    <br>
+<h2>My Skills</h2>
+<br>
+</div>
+<div id="skillbox">
+    <div class="normal"><h3><b>HTML</b></h3>
+        <p><b>Beginner</b></p>
+    </div>
+    <div class="normal">
+        <h3><b>CSS</b></h3>
+        <p><b>Beginner</b></p>
+    </div>
+    <di class="normal">
+        <h3> <b>JavaScript</b></h3>
+        <p><b>Learning</b></p>
+    </div>
+
+
+
+</div>
+<div id="Project">
+    <div><h2><b>My Projects</b></h2></div>
+    <div class="yo"><h3><b>Project 1</b></h3>
+        <p><b>A simple HTML & Css webpage</b></p>
+    
+    </div>
+    <div class="yo">
+        <h3><b>Project 2</b></h3>
+        <p><b>Another awesome project</b></p>
+    </div>
+</div><br><br>
+<div  style="margin-left: 100px;">
+    <h3><B>Contact Me</B></h3><br>
+
+</div>
+<div class="form">
+    <label for="Name">Name</label><br>
+    <input type="text" id="Name" placeholder="Enter your Name">
+    <br>
+    <label for="Email">Email</label><br>
+    <input type="text" id="Email" placeholder="Enter your Email"><br>
+    <label for="Message">Message</label><br>
+    <textarea  id="Message" placeholder="Write your Message" cols="45"></textarea>
+    <input type="submit" style="background-color: blue; color: aliceblue;">
+
+</div><br><br>
+<div style="background-color: blue; text-align: center; color: aliceblue;"><p>2025 John Doe.All rights reserved.</p></div>
+
+
+
+</body>
+</html>
